@@ -5,7 +5,9 @@
     "version": 1,
     "chain": "Ethereum",
     "endpoint": {
-      "ethereum": "https://api.thegraph.com/subgraphs/name/croco-finance/sushiswap"
+      "ethereum": "https://api.thegraph.com/subgraphs/name/croco-finance/sushiswap",
+      "bsc": "https://api.thegraph.com/subgraphs/name/sushiswap/bsc-exchange",
+      "polygon": "https://api.thegraph.com/subgraphs/name/sushiswap/matic-exchange"
     }
   },
   "entities": {
@@ -74,6 +76,34 @@
         "to_token": "to_token",
         "from_token_amount": "from_token_amount",
         "to_token_amount": "to_token_amount"
+      }
+    },
+    "pool": {
+      "attributes": {
+        "id": [
+          "id"
+        ],
+        "pool_tokens": [
+          [
+            "token0",
+            "symbol"
+          ],
+          [
+            "token1",
+            "symbol"
+          ]
+        ]
+      },
+      "query": {
+        "name": "pairs",
+        "extra_fields": {},
+        "params": {
+          "orderBy": "id",
+          "initial_value": "0"
+        }
+      },
+      "transformations": {
+        "pool_tokens": "concat_symbols"
       }
     }
   }
