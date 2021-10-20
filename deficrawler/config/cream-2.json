@@ -7,7 +7,8 @@
     "endpoint": {
       "ethereum": "https://api.thegraph.com/subgraphs/name/creamfinancedev/cream-lending",
       "bsc": "https://api.thegraph.com/subgraphs/name/akshaysrivastav/cream-finance-bsc",
-      "polygon":"https://api.thegraph.com/subgraphs/name/creamfinancedev/cream-polygon"
+      "polygon":"https://api.thegraph.com/subgraphs/name/creamfinancedev/cream-polygon",
+      "arbitrum": "https://api.thegraph.com/subgraphs/name/creamfinancedev/cream-arbitrum"
     }
   },
   "entities": {
